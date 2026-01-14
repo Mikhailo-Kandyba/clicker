@@ -1,74 +1,33 @@
 <!doctype html>
 <html lang="uk">
-<head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-    <title>Click Rush</title>
-    <link rel="stylesheet" href="style.css" />
-</head>
-<body>
-<main class="app">
-    <header class="top">
-        <div>
-            <h1>Click Rush</h1>
-            <p class="subtitle">Натискай якнайшвидше за 15 секунд 🔥</p>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <title>Клікер зі звуком</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <div class="box">
+            <h2 style="margin:6px 0 0;">Клікер</h2>
+            <p style="margin:6px 0 12px;color:#cfcfcf;">Натискай швидко за 10 секунд</p>
+            <div class="row">
+                <div>Час: <span id="time" class="big">10</span>s</div>
+                <div>Очки: <span id="score" class="big">0</span></div>
+            </div>
+            <div class="arena">
+                <div id="float" class="float">+1</div>
+                <button id="clickBtn" disabled>КЛІК!</button>
+            </div>
+            <button id="startBtn">Старт</button>
+            <div class="bottom">
+                <label>
+                    <input id="sound" type="checkbox" checked>
+                    <span>Звук</span>
+                </label>
+                <span style="opacity:.85;">Space = клік</span>
+            </div>
+            <p id="msg">Натисни “Старт”.</p>
         </div>
-
-        <div class="stats">
-            <div class="stat">
-                <div class="label">Час</div>
-                <div class="value"><span id="time">15.0</span>s</div>
-            </div>
-            <div class="stat">
-                <div class="label">Очки</div>
-                <div class="value" id="score">0</div>
-            </div>
-            <div class="stat">
-                <div class="label">Рекорд</div>
-                <div class="value" id="best">0</div>
-            </div>
-        </div>
-    </header>
-
-    <section class="card">
-        <div class="arena">
-            <button id="clickBtn" class="click-btn" type="button">
-                <span class="btn-text">CLICK</span>
-                <span class="btn-hint">Space або клік</span>
-            </button>
-
-            <div id="floatingLayer" class="floating-layer" aria-hidden="true"></div>
-        </div>
-
-        <div class="controls">
-            <button id="startBtn" class="secondary" type="button">▶ Старт</button>
-            <button id="resetBtn" class="ghost" type="button">↺ Скинути</button>
-
-            <label class="toggle">
-                <input id="soundToggle" type="checkbox" checked />
-                <span>Звук</span>
-            </label>
-
-            <div class="difficulty">
-                <span class="muted">Тривалість:</span>
-                <select id="durationSelect">
-                    <option value="10">10s</option>
-                    <option value="15" selected>15s</option>
-                    <option value="20">20s</option>
-                </select>
-            </div>
-        </div>
-
-        <footer class="footer">
-            <div class="combo">
-                Комбо: <span id="combo">x1</span>
-                <span class="muted"> (швидкі кліки дають бонус)</span>
-            </div>
-            <div id="message" class="message"></div>
-        </footer>
-    </section>
-</main>
-
-<script src="script.js"></script>
-</body>
+    <script src="script.js"></script>
+    </body>
 </html>
